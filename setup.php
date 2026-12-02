@@ -4,7 +4,7 @@
  * Plugin de ejemplo para probar el CI de sincronizacion a repo publico.
  */
 
-define('PLUGIN_PUBSYNC_VERSION', '1.0.6');
+define('PLUGIN_PUBSYNC_VERSION', '1.0.7');
 
 function plugin_version_pubsync(): array
 {
