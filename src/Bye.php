@@ -6,6 +6,6 @@ class Bye
 {
     public static function say(): string
     {
-        return "adios";
+        return "adios 2";
     }
 }
